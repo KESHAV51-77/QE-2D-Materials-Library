@@ -1,0 +1,27 @@
+&CONTROL
+    calculation = 'scf'
+    prefix = 'gaas_2d'
+    outdir = './tmp/'
+    pseudo_dir = './'
+/
+&SYSTEM
+    ibrav = 4
+    celldm(1) = 7.6534
+    celldm(3) = 4.4444
+    nat = 2
+    ntyp = 2
+    ecutwfc = __ECUT__
+    ecutrho = __ECUTRHO__
+/
+&ELECTRONS
+    conv_thr = 1.0d-8
+/
+ATOMIC_SPECIES
+Ga  69.723  Ga.pbe-dn-rrkjus_psl.1.0.0.UPF
+As  74.922  As.pbe-n-rrkjus_psl.1.0.0.UPF
+ATOMIC_POSITIONS crystal
+Ga  0.333333333  0.666666667  0.000000000
+As  0.666666667  0.333333333  0.036500000
+K_POINTS automatic
+12 12 1 0 0 0
+

@@ -1,0 +1,6 @@
+&BANDS
+    prefix = 'gaas_2d'
+    outdir = './tmp/'
+    filband = 'gaas_bands.dat'
+/
+

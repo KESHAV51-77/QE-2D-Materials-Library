@@ -12,3 +12,4 @@ A curated library of **Quantum ESPRESSO** DFT workflows—covering cutoff/k-poin
 | 02 | [Monolayer Graphene](02_Graphene/) | Hexagonal ($P6/mmm$) | 2.465 | 0.00 eV (Dirac cone, K) | Semimetal |
 | 03 | [Monolayer h-BN](03_hBN_monolayer/) | Hexagonal | 2.514 | 4.65 eV (Direct, K) | Insulator |
 | 04 | [Monolayer Bi₂Se₃ (1 QL)](04_Bi2Se3_monolayer/) | Hexagonal ($R\bar{3}m$ slab) | 4.152 | 0.85 eV (Indirect, near Γ) | Semiconductor |
+| 05 | [Monolayer GaAs](05_GaAs_monolayer/) | Buckled Hexagonal ($P3m1$) | 4.043 | ~1.05 eV | Semiconductor |

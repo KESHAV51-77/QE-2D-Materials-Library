@@ -1,0 +1,9 @@
+&PROJWFC
+    prefix = 'gaas_2d'
+    outdir = './tmp/'
+    filpdos = 'gaas_pdos'
+    Emin = -10.0
+    Emax = 8.0
+    DeltaE = 0.02
+/
+
