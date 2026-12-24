@@ -1,0 +1,36 @@
+&CONTROL
+    calculation = 'bands'
+    prefix = 'phosphorene'
+    outdir = './tmp/'
+    pseudo_dir = './'
+/
+&SYSTEM
+    ibrav = 8
+    celldm(1) = 6.239241
+    celldm(2) = 1.398777
+    celldm(3) = 5.451754
+    nat = 4
+    ntyp = 1
+    nbnd = 18
+    ecutwfc = 50
+    ecutrho = 400
+/
+&ELECTRONS
+    conv_thr = 1.0d-6
+    diagonalization = 'cg'
+/
+ATOMIC_SPECIES
+P   30.974  P.pbe-n-rrkjus_psl.1.0.0.UPF
+ATOMIC_POSITIONS crystal
+P  -0.0000000000  0.0884897059  0.0586100438
+P   0.0000000000  0.9115102941 -0.0586100438
+P   0.5000000000  0.4115102941  0.0586100438
+P   0.5000000000  0.5884897059 -0.0586100438
+K_POINTS crystal_b
+5
+0.0000000000  0.0000000000  0.0000000000  35
+0.5000000000  0.0000000000  0.0000000000  25
+0.5000000000  0.5000000000  0.0000000000  35
+0.0000000000  0.5000000000  0.0000000000  25
+0.0000000000  0.0000000000  0.0000000000   1
+

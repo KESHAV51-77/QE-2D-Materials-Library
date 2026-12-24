@@ -1,0 +1,29 @@
+&CONTROL
+    calculation = 'scf'
+    prefix = 'phosphorene'
+    outdir = './tmp/'
+    pseudo_dir = './'
+/
+&SYSTEM
+    ibrav = 8
+    celldm(1) = 6.2361
+    celldm(2) = 1.4000
+    celldm(3) = 5.4545
+    nat = 4
+    ntyp = 1
+    ecutwfc = 50
+    ecutrho = 400
+/
+&ELECTRONS
+    conv_thr = 1.0d-8
+/
+ATOMIC_SPECIES
+P   30.974  P.pbe-n-rrkjus_psl.1.0.0.UPF
+ATOMIC_POSITIONS crystal
+P   0.000000000  0.088000000   0.059000000
+P   0.000000000  0.912000000  -0.059000000
+P   0.500000000  0.412000000   0.059000000
+P   0.500000000  0.588000000  -0.059000000
+K_POINTS automatic
+_kx_ _ky_ 1 0 0 0
+

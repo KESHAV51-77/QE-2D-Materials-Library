@@ -1,0 +1,6 @@
+&BANDS
+    prefix = 'phosphorene'
+    outdir = './tmp/'
+    filband = 'phosphorene_bands.dat'
+/
+

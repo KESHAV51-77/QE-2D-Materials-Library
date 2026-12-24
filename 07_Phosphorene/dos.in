@@ -1,0 +1,9 @@
+&DOS
+    prefix = 'phosphorene'
+    outdir = './tmp/'
+    fildos = 'phosphorene_dos.dat'
+    Emin = -10.0
+    Emax = 8.0
+    DeltaE = 0.02
+/
+
