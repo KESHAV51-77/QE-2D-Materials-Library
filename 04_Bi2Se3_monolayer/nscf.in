@@ -1,0 +1,32 @@
+&CONTROL
+    calculation = 'nscf'
+    prefix = 'bi2se3'
+    outdir = './tmp/'
+    pseudo_dir = './'
+/
+&SYSTEM
+    ibrav = 4
+    celldm(1) = 7.846397
+    celldm(3) = 6.020977
+    nat = 5
+    ntyp = 2
+    nbnd = 36
+    ecutwfc = 60
+    ecutrho = 480
+    occupations = 'tetrahedra'
+/
+&ELECTRONS
+    conv_thr = 1.0d-8
+/
+ATOMIC_SPECIES
+Bi  208.980  Bi.pbe-dn-rrkjus_psl.1.0.0.UPF
+Se   78.971  Se.pbe-n-rrkjus_psl.1.0.0.UPF
+ATOMIC_POSITIONS crystal
+Se  0.000000000  0.000000000   0.000000000
+Bi  0.333333330  0.666667000   0.0787668505
+Bi  0.666667000  0.333333330  -0.0787668505
+Se  0.666667000  0.333333330   0.1420575803
+Se  0.333333330  0.666667000  -0.1420575803
+K_POINTS automatic
+24 24 1 0 0 0
+

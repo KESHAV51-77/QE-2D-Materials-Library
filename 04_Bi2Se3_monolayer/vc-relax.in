@@ -1,0 +1,39 @@
+&CONTROL
+    calculation = 'vc-relax'
+    prefix = 'bi2se3'
+    outdir = './tmp/'
+    pseudo_dir = './'
+    forc_conv_thr = 1.0d-4
+    etot_conv_thr = 1.0d-5
+/
+&SYSTEM
+    ibrav = 4
+    celldm(1) = 7.8235
+    celldm(3) = 6.0386
+    nat = 5
+    ntyp = 2
+    ecutwfc = 60
+    ecutrho = 480
+/
+&ELECTRONS
+    conv_thr = 1.0d-8
+/
+&IONS
+    ion_dynamics = 'bfgs'
+/
+&CELL
+    cell_dynamics = 'bfgs'
+    cell_dofree = '2Dxy'
+/
+ATOMIC_SPECIES
+Bi  208.980  Bi.pbe-dn-rrkjus_psl.1.0.0.UPF
+Se   78.971  Se.pbe-n-rrkjus_psl.1.0.0.UPF
+ATOMIC_POSITIONS crystal
+Se  0.000000000  0.000000000   0.000000000
+Bi  0.333333333  0.666667000   0.072500000
+Bi  0.666667000  0.333333333  -0.072500000
+Se  0.666667000  0.333333333   0.141500000
+Se  0.333333333  0.666667000  -0.141500000
+K_POINTS automatic
+12 12 1 0 0 0
+

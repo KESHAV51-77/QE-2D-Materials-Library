@@ -1,0 +1,6 @@
+&BANDS
+    prefix = 'bi2se3'
+    outdir = './tmp/'
+    filband = 'bi2se3_bands.dat'
+/
+

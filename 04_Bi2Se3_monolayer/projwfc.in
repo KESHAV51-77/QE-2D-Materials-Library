@@ -1,0 +1,9 @@
+&PROJWFC
+    prefix = 'bi2se3'
+    outdir = './tmp/'
+    filpdos = 'bi2se3_pdos'
+    Emin = -8.0
+    Emax = 8.0
+    DeltaE = 0.02
+/
+

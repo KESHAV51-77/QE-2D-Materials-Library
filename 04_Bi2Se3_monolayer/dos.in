@@ -1,0 +1,9 @@
+&DOS
+    prefix = 'bi2se3'
+    outdir = './tmp/'
+    fildos = 'bi2se3_dos.dat'
+    Emin = -8.0
+    Emax = 8.0
+    DeltaE = 0.02
+/
+
