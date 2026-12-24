@@ -1,0 +1,38 @@
+&CONTROL
+    calculation = 'vc-relax'
+    prefix = 'silicene'
+    outdir = './tmp/'
+    pseudo_dir = './'
+    forc_conv_thr = 1.0d-4
+    etot_conv_thr = 1.0d-5
+/
+&SYSTEM
+    ibrav = 4
+    celldm(1) = 7.2943
+    celldm(3) = 4.6632
+    nat = 2
+    ntyp = 1
+    ecutwfc = 50
+    ecutrho = 400
+    occupations = 'smearing'
+    smearing = 'mv'
+    degauss = 0.01
+/
+&ELECTRONS
+    conv_thr = 1.0d-8
+/
+&IONS
+    ion_dynamics = 'bfgs'
+/
+&CELL
+    cell_dynamics = 'bfgs'
+    cell_dofree = '2Dxy'
+/
+ATOMIC_SPECIES
+Si  28.085  Si.pbe-n-rrkjus_psl.1.0.0.UPF
+ATOMIC_POSITIONS crystal
+Si  0.333333333  0.666666667  0.000000000
+Si  0.666666667  0.333333333  0.025000000
+K_POINTS automatic
+18 18 1 0 0 0
+

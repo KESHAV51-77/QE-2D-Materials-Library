@@ -1,0 +1,29 @@
+&CONTROL
+    calculation = 'nscf'
+    prefix = 'silicene'
+    outdir = './tmp/'
+    pseudo_dir = './'
+/
+&SYSTEM
+    ibrav = 4
+    celldm(1) = 7.308050
+    celldm(3) = 4.654426
+    nat = 2
+    ntyp = 1
+    nbnd = 10
+    ecutwfc = 50
+    ecutrho = 400
+    occupations = 'tetrahedra'
+/
+&ELECTRONS
+    conv_thr = 1.0d-6
+    diagonalization = 'cg'
+/
+ATOMIC_SPECIES
+Si  28.085  Si.pbe-n-rrkjus_psl.1.0.0.UPF
+ATOMIC_POSITIONS crystal
+Si  0.3333333330  0.6666666670 -0.0001606539
+Si  0.6666666670  0.3333333330  0.0251606539
+K_POINTS automatic
+30 30 1 0 0 0
+

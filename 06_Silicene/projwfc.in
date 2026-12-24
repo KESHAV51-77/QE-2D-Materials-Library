@@ -1,0 +1,9 @@
+&PROJWFC
+    prefix = 'silicene'
+    outdir = './tmp/'
+    filpdos = 'silicene_pdos'
+    Emin = -10.0
+    Emax = 8.0
+    DeltaE = 0.02
+/
+
