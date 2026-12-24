@@ -9,4 +9,4 @@ A curated library of **Quantum ESPRESSO** DFT workflows—covering cutoff/k-poin
 | # | Material | Phase / Lattice | Relaxed $a_0$ (Å) | Band Gap (PBE) | Type |
 | :-: | :--- | :--- | :---: | :---: | :--- |
 | 01 | [Monolayer MoS₂](01_MoS2_monolayer/) | 2H Hexagonal | 3.185 | 1.68 eV (Direct, K) | Semiconductor |
-
+| 02 | [Monolayer Graphene](02_Graphene/) | Hexagonal ($P6/mmm$) | 2.465 | 0.00 eV (Dirac cone, K) | Semimetal |
