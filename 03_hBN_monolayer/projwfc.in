@@ -1,0 +1,9 @@
+&PROJWFC
+    prefix = 'hbn'
+    outdir = './tmp/'
+    filpdos = 'hbn_pdos'
+    Emin = -12.0
+    Emax = 10.0
+    DeltaE = 0.02
+/
+

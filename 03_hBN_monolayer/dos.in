@@ -1,0 +1,9 @@
+&DOS
+    prefix = 'hbn'
+    outdir = './tmp/'
+    fildos = 'hbn_dos.dat'
+    Emin = -12.0
+    Emax = 10.0
+    DeltaE = 0.02
+/
+

@@ -1,0 +1,6 @@
+&BANDS
+    prefix = 'hbn'
+    outdir = './tmp/'
+    filband = 'hbn_bands.dat'
+/
+

@@ -1,0 +1,32 @@
+&CONTROL
+    calculation = 'bands'
+    prefix = 'hbn'
+    outdir = './tmp/'
+    pseudo_dir = './'
+/
+&SYSTEM
+    ibrav = 4
+    celldm(1) = 4.751212
+    celldm(3) = 5.966053
+    nat = 2
+    ntyp = 2
+    nbnd = 12
+    ecutwfc = 70
+    ecutrho = 560
+/
+&ELECTRONS
+    conv_thr = 1.0d-8
+/
+ATOMIC_SPECIES
+B  10.811  B.pbe-n-rrkjus_psl.1.0.0.UPF
+N  14.007  N.pbe-n-rrkjus_psl.1.0.0.UPF
+ATOMIC_POSITIONS crystal
+B  0.333333333  0.666666667  0.000000000
+N  0.666666667  0.333333333  0.000000000
+K_POINTS crystal_b
+4
+0.0000000000  0.0000000000  0.0000000000  40   ! Gamma
+0.5000000000  0.0000000000  0.0000000000  30   ! M
+0.3333333333  0.3333333333  0.0000000000  40   ! K
+0.0000000000  0.0000000000  0.0000000000   1   ! Gamma
+
