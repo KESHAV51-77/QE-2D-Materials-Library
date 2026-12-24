@@ -1,0 +1,6 @@
+&BANDS
+    prefix = 'mos2_mono'
+    outdir = './tmp/'
+    filband = 'mos2_bands.dat'
+/
+

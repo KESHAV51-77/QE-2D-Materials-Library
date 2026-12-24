@@ -1,0 +1,30 @@
+&CONTROL
+    calculation = 'nscf'
+    prefix = 'mos2_mono'
+    outdir = './tmp/'
+    pseudo_dir = './'
+/
+&SYSTEM
+    ibrav = 4
+    celldm(1) = 6.019302
+    celldm(3) = 5.814628
+    nat = 3
+    ntyp = 2
+    nbnd = 26
+    ecutwfc = 70
+    ecutrho = 560
+    occupations = 'tetrahedra'
+/
+&ELECTRONS
+    conv_thr = 1.0d-8
+/
+ATOMIC_SPECIES
+Mo  95.94  Mo.pbe-spn-rrkjus_psl.1.0.0.UPF
+S   32.06  S.pbe-n-rrkjus_psl.1.0.0.UPF
+ATOMIC_POSITIONS crystal
+Mo  0.000000000  0.000000000   0.000000000
+S   0.333333000  0.666667000   0.0844497833
+S   0.333333000  0.666667000  -0.0844497833
+K_POINTS automatic
+24 24 1 0 0 0
+

@@ -1,0 +1,9 @@
+&DOS
+    prefix = 'mos2_mono'
+    outdir = './tmp/'
+    fildos = 'mos2_dos.dat'
+    Emin = -10.0
+    Emax = 10.0
+    DeltaE = 0.02
+/
+

@@ -1,0 +1,6 @@
+tmp/
+*.UPF
+*.out
+*.wfc*
+*.save/
+

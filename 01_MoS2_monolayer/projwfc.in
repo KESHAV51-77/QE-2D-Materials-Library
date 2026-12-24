@@ -1,0 +1,9 @@
+&PROJWFC
+    prefix = 'mos2_mono'
+    outdir = './tmp/'
+    filpdos = 'mos2_pdos'
+    Emin = -10.0
+    Emax = 10.0
+    DeltaE = 0.02
+/
+
