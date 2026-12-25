@@ -15,3 +15,4 @@ A curated library of **Quantum ESPRESSO** DFT workflows—covering cutoff/k-poin
 | 05 | [Monolayer GaAs](05_GaAs_monolayer/) | Buckled Hexagonal ($P3m1$) | 4.043 | ~1.05 eV | Semiconductor |
 | 06 | [Monolayer Silicene](06_Silicene/) | Buckled Hexagonal ($P\bar{3}m1$) | 3.867 | 0.00 eV (Dirac cone, K) | Semimetal |
 | 07 | [Monolayer Phosphorene](07_Phosphorene/) | Orthorhombic ($Pmna$) | 3.302 / 4.618 | 0.91 eV (Direct, Γ) | Semiconductor |
+| 08 | [Monolayer 2H-WSe₂](08_WSe2_monolayer/) | 2H Hexagonal ($P\bar{6}m2$) | 3.319 | 1.55 eV (Direct, K) | Semiconductor |

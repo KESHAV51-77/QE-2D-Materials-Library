@@ -1,0 +1,9 @@
+&DOS
+    prefix = 'wse2_mono'
+    outdir = './tmp/'
+    fildos = 'wse2_dos.dat'
+    Emin = -8.0
+    Emax = 8.0
+    DeltaE = 0.02
+/
+

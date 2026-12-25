@@ -1,0 +1,6 @@
+&BANDS
+    prefix = 'wse2_mono'
+    outdir = './tmp/'
+    filband = 'wse2_bands.dat'
+/
+

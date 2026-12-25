@@ -1,0 +1,28 @@
+&CONTROL
+    calculation = 'scf'
+    prefix = 'wse2_mono'
+    outdir = './tmp/'
+    pseudo_dir = './'
+/
+&SYSTEM
+    ibrav = 4
+    celldm(1) = 6.272749
+    celldm(3) = 5.573322
+    nat = 3
+    ntyp = 2
+    ecutwfc = 60
+    ecutrho = 480
+/
+&ELECTRONS
+    conv_thr = 1.0d-8
+/
+ATOMIC_SPECIES
+W   183.840  W.pbe-spn-kjpaw_psl.1.0.0.UPF
+Se   78.971  Se.pbe-n-kjpaw_psl.1.0.0.UPF
+ATOMIC_POSITIONS crystal
+W   0.0000000000  0.0000000000  0.0000000000
+Se  0.3333333330  0.6666666670  0.0907299865
+Se  0.3333333330  0.6666666670 -0.0907299865
+K_POINTS automatic
+12 12 1 0 0 0
+
