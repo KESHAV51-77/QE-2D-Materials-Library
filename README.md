@@ -18,3 +18,4 @@ A curated library of **Quantum ESPRESSO** DFT workflows—covering cutoff/k-poin
 | 08 | [Monolayer 2H-WSe₂](08_WSe2_monolayer/) | 2H Hexagonal ($P\bar{6}m2$) | 3.319 | 1.55 eV (Direct, K) | Semiconductor |
 | 09 | [Monolayer 1T-ZrS₂](09_ZrS2_monolayer/) | 1T Hexagonal ($P\bar{3}m1$) | 3.684 | 1.19 eV (Indirect, Γ → M) | Semiconductor |
 | 10 | [Monolayer α-InSe](10_InSe_monolayer/) | Hexagonal ($P\bar{6}m2$) | 4.073 | 1.41 eV (Indirect, near Γ) | Semiconductor |
+| 11 | [Monolayer Ti₂CO₂ MXene](11_Ti2CO2_MXene/) | Hexagonal ($P\bar{3}m1$) | 3.033 | 0.26 eV (Indirect, Γ → M) | Semiconductor |

@@ -1,0 +1,40 @@
+&CONTROL
+    calculation = 'vc-relax'
+    prefix = 'ti2co2_mxene'
+    outdir = './tmp/'
+    pseudo_dir = './'
+    forc_conv_thr = 1.0d-4
+    etot_conv_thr = 1.0d-5
+/
+&SYSTEM
+    ibrav = 4
+    celldm(1) = 5.7259
+    celldm(3) = 6.1056
+    nat = 5
+    ntyp = 3
+    ecutwfc = 70
+    ecutrho = 560
+/
+&ELECTRONS
+    conv_thr = 1.0d-8
+    mixing_beta = 0.3
+/
+&IONS
+    ion_dynamics = 'bfgs'
+/
+&CELL
+    cell_dynamics = 'bfgs'
+    cell_dofree = '2Dxy'
+/
+ATOMIC_SPECIES
+Ti  47.867  Ti.pbe-spn-kjpaw_psl.1.0.0.UPF
+C   12.011  C.pbe-n-kjpaw_psl.1.0.0.UPF
+O   15.999  O.pbe-n-kjpaw_psl.1.0.0.UPF
+ATOMIC_POSITIONS crystal
+C   0.000000000  0.000000000   0.000000000
+Ti  0.333333333  0.666666667   0.062500000
+Ti  0.666666667  0.333333333  -0.062500000
+O   0.666666667  0.333333333   0.123500000
+O   0.333333333  0.666666667  -0.123500000
+K_POINTS automatic
+12 12 1 0 0 0

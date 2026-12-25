@@ -1,0 +1,33 @@
+&CONTROL
+    calculation = 'nscf'
+    prefix = 'ti2co2_mxene'
+    outdir = './tmp/'
+    pseudo_dir = './'
+/
+&SYSTEM
+    ibrav = 4
+    celldm(1) = 5.731910
+    celldm(3) = 6.099198
+    nat = 5
+    ntyp = 3
+    nbnd = 28
+    ecutwfc = 70
+    ecutrho = 560
+    occupations = 'tetrahedra'
+/
+&ELECTRONS
+    conv_thr = 1.0d-6
+    diagonalization = 'cg'
+/
+ATOMIC_SPECIES
+Ti  47.867  Ti.pbe-spn-kjpaw_psl.1.0.0.UPF
+C   12.011  C.pbe-n-kjpaw_psl.1.0.0.UPF
+O   15.999  O.pbe-n-kjpaw_psl.1.0.0.UPF
+ATOMIC_POSITIONS crystal
+C  -0.0000000000  0.0000000000  0.0000000000
+Ti  0.3333333330  0.6666666670  0.0707542917
+Ti  0.6666666670  0.3333333330 -0.0707542917
+O   0.6666666670  0.3333333330  0.1198670593
+O   0.3333333330  0.6666666670 -0.1198670593
+K_POINTS automatic
+24 24 1 0 0 0

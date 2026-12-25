@@ -1,0 +1,8 @@
+&PROJWFC
+    prefix = 'ti2co2_mxene'
+    outdir = './tmp/'
+    filpdos = 'ti2co2_pdos'
+    Emin = -10.0
+    Emax = 8.0
+    DeltaE = 0.02
+/
