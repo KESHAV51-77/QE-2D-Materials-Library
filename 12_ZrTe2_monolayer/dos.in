@@ -1,0 +1,8 @@
+&DOS
+    prefix = 'zrte2_1t'
+    outdir = './tmp/'
+    fildos = 'zrte2_dos.dat'
+    Emin = -8.0
+    Emax = 8.0
+    DeltaE = 0.02
+/

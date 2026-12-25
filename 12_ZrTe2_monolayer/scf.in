@@ -1,0 +1,31 @@
+&CONTROL
+    calculation = 'scf'
+    prefix = 'zrte2_1t'
+    outdir = './tmp/'
+    pseudo_dir = './'
+/
+&SYSTEM
+    ibrav = 4
+    celldm(1) = 7.513092
+    celldm(3) = 4.653147
+    nat = 3
+    ntyp = 2
+    ecutwfc = 60
+    ecutrho = 480
+    occupations = 'smearing'
+    smearing = 'mv'
+    degauss = 0.01
+/
+&ELECTRONS
+    conv_thr = 1.0d-8
+    mixing_beta = 0.3
+/
+ATOMIC_SPECIES
+Zr  91.224  Zr.pbe-spn-kjpaw_psl.1.0.0.UPF
+Te 127.600  Te.pbe-n-kjpaw_psl.1.0.0.UPF
+ATOMIC_POSITIONS crystal
+Zr -0.0000000000 -0.0000000000  0.0000000000
+Te  0.3333333330  0.6666666670 -0.0972805901
+Te  0.6666666670  0.3333333330  0.0972805901
+K_POINTS automatic
+18 18 1 0 0 0

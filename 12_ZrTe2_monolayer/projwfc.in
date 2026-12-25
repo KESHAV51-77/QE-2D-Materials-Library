@@ -1,0 +1,8 @@
+&PROJWFC
+    prefix = 'zrte2_1t'
+    outdir = './tmp/'
+    filpdos = 'zrte2_pdos'
+    Emin = -8.0
+    Emax = 8.0
+    DeltaE = 0.02
+/

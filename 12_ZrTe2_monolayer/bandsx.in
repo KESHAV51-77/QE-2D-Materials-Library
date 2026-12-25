@@ -1,0 +1,5 @@
+&BANDS
+    prefix = 'zrte2_1t'
+    outdir = './tmp/'
+    filband = 'zrte2_bands.dat'
+/
