@@ -1,0 +1,28 @@
+&CONTROL
+    calculation = 'scf'
+    prefix = 'inse_mono'
+    outdir = './tmp/'
+    pseudo_dir = './'
+/
+&SYSTEM
+    ibrav = 4
+    celldm(1) = 7.7290
+    celldm(3) = 4.8900
+    nat = 4
+    ntyp = 2
+    ecutwfc = 60
+    ecutrho = 480
+/
+&ELECTRONS
+    conv_thr = 1.0d-8
+/
+ATOMIC_SPECIES
+In  114.818  In.pbe-dn-kjpaw_psl.1.0.0.UPF
+Se   78.971  Se.pbe-n-kjpaw_psl.1.0.0.UPF
+ATOMIC_POSITIONS crystal
+In  0.333333333  0.666666667   0.070500000
+In  0.333333333  0.666666667  -0.070500000
+Se  0.666666667  0.333333333   0.135500000
+Se  0.666666667  0.333333333  -0.135500000
+K_POINTS automatic
+_s_ _s_ 1 0 0 0

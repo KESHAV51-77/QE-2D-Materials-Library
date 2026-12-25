@@ -1,0 +1,31 @@
+&CONTROL
+    calculation = 'nscf'
+    prefix = 'inse_mono'
+    outdir = './tmp/'
+    pseudo_dir = './'
+/
+&SYSTEM
+    ibrav = 4
+    celldm(1) = 7.696541
+    celldm(3) = 4.910622
+    nat = 4
+    ntyp = 2
+    nbnd = 28
+    ecutwfc = 60
+    ecutrho = 480
+    occupations = 'tetrahedra'
+/
+&ELECTRONS
+    conv_thr = 1.0d-6
+    diagonalization = 'cg'
+/
+ATOMIC_SPECIES
+In  114.818  In.pbe-dn-kjpaw_psl.1.0.0.UPF
+Se   78.971  Se.pbe-n-kjpaw_psl.1.0.0.UPF
+ATOMIC_POSITIONS crystal
+In  0.3333333330  0.6666666670  0.0705927829
+In  0.3333333330  0.6666666670 -0.0705927829
+Se  0.6666666670  0.3333333330  0.1348409656
+Se  0.6666666670  0.3333333330 -0.1348409656
+K_POINTS automatic
+24 24 1 0 0 0

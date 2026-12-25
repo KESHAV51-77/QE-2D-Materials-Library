@@ -1,0 +1,8 @@
+&DOS
+    prefix = 'inse_mono'
+    outdir = './tmp/'
+    fildos = 'inse_dos.dat'
+    Emin = -8.0
+    Emax = 8.0
+    DeltaE = 0.02
+/

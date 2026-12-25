@@ -1,0 +1,5 @@
+&BANDS
+    prefix = 'inse_mono'
+    outdir = './tmp/'
+    filband = 'inse_bands.dat'
+/

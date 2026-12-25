@@ -1,0 +1,8 @@
+&PROJWFC
+    prefix = 'inse_mono'
+    outdir = './tmp/'
+    filpdos = 'inse_pdos'
+    Emin = -8.0
+    Emax = 8.0
+    DeltaE = 0.02
+/
